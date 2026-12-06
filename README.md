@@ -1,4 +1,3 @@
-<img width="1280" height="720" alt="infographics- echo" src="https://github.com/user-attachments/assets/29099832-cfcd-49fd-97f7-c9ac9a08011b" /># ECHO SQL
 
 > **Your data is wrong. ECHO finds out why.**
 
@@ -125,7 +124,7 @@ The Streamlit dashboard is the face of ECHO: **Trace the bug. Prove the fix.**
 Paste a query and click **Investigate, fix and prove**. The sidebar shows the API connection, the in-process engine switch, the local Ollama explainer settings, the SQL checker settings and the system modules (AST parser and security guard, DuckDB step trace runner, fan-out and anomaly detectors, FixGenerator and `verify()`).
 
 <p align="center">
-  <img src="documents/workspace1.jpeg" alt="ECHO SQL workspace" width="100%">
+  <img src="documents/workspace.jpeg" alt="ECHO SQL workspace" width="100%">
 </p>
 
 ### Pipeline overview, fix and proof
