@@ -1,4 +1,4 @@
-# ECHO SQL
+<img width="1280" height="720" alt="infographics- echo" src="https://github.com/user-attachments/assets/29099832-cfcd-49fd-97f7-c9ac9a08011b" /># ECHO SQL
 
 > **Your data is wrong. ECHO finds out why.**
 
@@ -16,7 +16,7 @@ ECHO is a debugging tool for **silent SQL bugs**: duplicated rows, lost rows and
 | **Program** | DEPI Graduation Project |
 
 <p align="center">
-  <img src="documents/infographics-echo.jpeg" alt="ECHO SQL project infographic" width="100%">
+  <img src="documents/infographics- echo.jpeg" alt="ECHO SQL project infographic" width="100%">
 </p>
 
 ---
@@ -454,7 +454,7 @@ Direct pushes to `main` are not allowed.
 
 ## License
 
-Add a license for the project here (for example MIT), or state that it is for educational use only.
+This project is licensed under the [MIT License](LICENSE).
 
 ---
 
